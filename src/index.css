@@ -1,0 +1,43 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #F5F7F4;
+  color: #111315;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  --green: #6B8F71;
+  --green-dark: #3D5C47;
+  --green-light: #C8D5C8;
+  --green-pale: #E8F0E8;
+  --bg: #F5F7F4;
+  --purple: #8B7BA8;
+  --text: #111315;
+  --white: #FFFFFF;
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none !important;
+  }
+  .mobile-menu-btn {
+    display: flex !important;
+  }
+}
